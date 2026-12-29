@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contact Us | Brújula</title>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="travel_recommendation.js"></script>
+  </head>
+  <body>
+    <header>
+      <nav aria-label="Main">
+        <a class="brand" href="./"
+          ><svg width="39" height="39" viewBox="0 0 40 40" aria-hidden="true">
+            <circle
+              cx="20"
+              cy="20"
+              r="18"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            />
+            <path fill="currentColor" d="M30 8 24 24 10 32 16 16Z" />
+            <circle r="3" fill="white" cx="20" cy="20" /></svg
+          >Brújula</a
+        >
+        <div class="links">
+          <a href="index.html">Home</a><a href="about.html">About Us</a
+          ><a href="contact.html" aria-current="page">Contact Us</a>
+        </div>
+        <form id="search" role="search" action="index.html">
+          <input
+            name="q"
+            type="search"
+            placeholder="Enter a destination or keyword"
+            aria-label="Search destinations"
+          /><button>Search</button
+          ><button type="button" id="clear">Clear</button>
+        </form>
+      </nav>
+    </header>
+    <main class="wrap">
+      <section class="split">
+        <div>
+          <small>CONTACT US</small>
+          <h1>Get in <em>touch</em></h1>
+          <p>
+            Have a question about a destination or a place we should feature?
+            Write to the Brújula team.
+          </p>
+          <img
+            class="short"
+            src="images/venice.webp"
+            alt="Boats and buildings on the Grand Canal in Venice"
+          />
+        </div>
+        <form id="contact">
+          <h2>Contact us</h2>
+          <label
+            >Name<input
+              name="name"
+              autocomplete="name"
+              required
+              maxlength="70"
+              pattern=".*\S.*"
+              placeholder="Your name" /></label
+          ><label
+            >Email<input
+              name="email"
+              type="email"
+              autocomplete="email"
+              required
+              placeholder="you@example.com" /></label
+          ><label
+            >Message<textarea
+              name="message"
+              rows="5"
+              required
+              maxlength="1000"
+              placeholder="Tell us about your trip"
+            ></textarea></label
+          ><button>Submit · Open email app ↗</button>
+          <p id="note" role="status">
+            Review and send the draft in your email app, or write directly to
+            <a id="recipient" href="mailto:zruiz24@gmail.com"
+              >zruiz24@gmail.com</a
+            >.
+          </p>
+        </form>
+      </section>
+    </main>
+    <footer>
+      <a href="./">Brújula</a><a href="about.html">About Us</a
+      ><a href="contact.html">Contact Us</a>
+    </footer>
+  </body>
+</html>
